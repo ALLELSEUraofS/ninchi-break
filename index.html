@@ -246,7 +246,7 @@ const questions = [
     "prompt": "",
     "options": [],
     "solution": "3分45秒",
-    "explanation": "本当の45分が来る前に解答してください。後半の問題が出た瞬間から、あなたの持ち時間も3分45秒でした。\n\n45分は1時間の3/4。線香が5分早く燃え尽きるなら、ずれもその3/4です。\n5分 × 3/4 ＝ 225秒 ＝ 3分45秒。\n\n正規手順でも計算してみましょう。1本目は両端、2本目は片端に同時に火をつけます。1本目が燃え尽きたら、2本目の反対側にも火をつけます。\n\n通常は30分＋15分＝45分。横にした場合は27分30秒＋13分45秒＝41分15秒です。\n\n扉の時計が示すのは解答に使った時間。聞かれたのは線香で測った時間のずれなので、時計が進んでも答えは変わりません。"
+    "explanation": "扉の時計が3分45秒を指した瞬間、スイッチを押してからちょうど45分。実は、45分台のうちはセーフです。時計が4分45秒を指すと46分になり、時間切れです。\n\n45分は1時間の3/4。線香が5分早く燃え尽きるなら、ずれもその3/4です。\n5分 × 3/4 ＝ 225秒 ＝ 3分45秒。\n\n正規手順でも計算してみましょう。1本目は両端、2本目は片端に同時に火をつけます。1本目が燃え尽きたら、2本目の反対側にも火をつけます。\n\n通常は30分＋15分＝45分。横にした場合は27分30秒＋13分45秒＝41分15秒です。\n\n扉の時計が示すのは解答に使った時間。聞かれたのは線香で測った時間のずれなので、時計が進んでも答えは変わりません。"
   },
   {
     "id": "Q03",
@@ -374,7 +374,7 @@ function correct(n,v){
 }
 function tally(s){return s.answers.slice(0,9).filter(a=>a.ok).length}
 function doorOpen(start,now){return now-start>=225000&&now-start<226000}
-function expired(start,now){return now-start>=226000}
+function expired(start,now){return now-start>=285000}
 
 // Count before compatibility normalization, preserving half-width kana.
 function answerUnits(raw){
@@ -594,9 +594,10 @@ function finish(n,timeout=false,door=false){
   if(state.start==null)return;
   const now=Date.now();
   timeout=expired(state.start,now);
-  if(timeout)door=false;
-  else if(doorOpen(state.start,now)){if(!door)return}
-  else if(door||!validPair(value))return;
+  if(door){
+   if(timeout)door=false;
+   else if(!doorOpen(state.start,now))return;
+  }else if(!validPair(value))return;
  }
  clearInterval(interval);
  if(n===10)state.seconds=elapsedSeconds(state.id,Date.now());
@@ -666,7 +667,7 @@ function incense(q){
   if(state.answers.length!==1||composing)return;
   const pair=inputs.map(el=>el.value);
   update(pair);
-  $('submit').disabled=!validPair(pair)||doorOpen(state.start,Date.now());
+  $('submit').disabled=!validPair(pair);
   hint.textContent=pair.every(s=>s.trim())&&!validPair(pair)?'分と秒は数字で入力してください。秒は0〜59です。':'';
  }
  for(const input of inputs){
@@ -675,11 +676,11 @@ function incense(q){
   input.oncompositionend=()=>{composing=false;sync()};
  }
  sync();
+ let lastSecond=-1;
  function tick(){
-  const now=Date.now();
-  if(expired(state.start,now)){finish(2,true);return}
-  if(doorOpen(state.start,now))$('submit').disabled=true;
-  const sec=elapsedSeconds(state.start,now);
+  const sec=elapsedSeconds(state.start,Date.now());
+  if(sec===lastSecond)return;
+  lastSecond=sec;
   clock.textContent=Math.floor(sec/60)+'分'+String(sec%60).padStart(2,'0')+'秒';
  }
  interval=setInterval(tick,25);tick();
