@@ -1,0 +1,959 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>IQクイズ：認知ブレイク！</title>
+<meta property="og:title" content="IQクイズ：認知ブレイク！">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://allelseuraofs.github.io/ninchi-break/">
+<meta property="og:description" content="その答え、本当に合ってる？　全10問、最高認知IQは160。最後の答えは、みんなで判定してください！">
+<meta property="og:image" content="https://allelseuraofs.github.io/ninchi-break/ninchi-break.png">
+<meta property="og:image:alt" content="IQクイズ 認知ブレイク！ 紫のドット絵の脳と黄色い稲妻。by ALLELSE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IQクイズ：認知ブレイク！">
+<meta name="twitter:description" content="その答え、本当に合ってる？　全10問、最高認知IQは160。最後の答えは、みんなで判定してください！">
+<meta name="twitter:image" content="https://allelseuraofs.github.io/ninchi-break/ninchi-break.png">
+<meta name="description" content="その答え、本当に合ってる？　全10問、最高認知IQは160。最後の答えは、みんなで判定してください！">
+<meta name="author" content="ALLELSE">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:only light;--ink:#201d33;--violet:#6436ed;--yellow:#ffdf50;--line:2px solid var(--ink)}
+body{margin:0;color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;background-color:#f6f5ff;background-image:linear-gradient(#614acc10 1px,transparent 1px),linear-gradient(90deg,#614acc10 1px,transparent 1px);background-size:27px 27px}
+main{width:min(770px,92%);margin:clamp(22px,5vh,58px) auto}
+header,.row,footer,.tools{display:flex;align-items:center;justify-content:space-between}
+header{margin:0 3px 23px}
+.tag{display:inline-block;background:var(--yellow);border:var(--line);box-shadow:2px 2px var(--ink);padding:3px 13px;font:bold .94rem monospace;transform:rotate(-4deg)}
+h1{font-size:clamp(1.65rem,6vw,3rem);margin:8px 0 0;font-weight:1000;letter-spacing:-.055em;line-height:1.2;-webkit-text-stroke:.025em}
+h1 span{color:var(--violet)}
+#art{width:clamp(96px,25vw,170px);height:auto;image-rendering:pixelated}
+article,details,dialog{background:white;border:var(--line);border-radius:16px;box-shadow:5px 6px var(--ink);padding:clamp(18px,4vw,34px);color:inherit}
+h2{font-size:1.34rem;margin:0;display:flex;gap:13px;align-items:center}
+.num{background:var(--violet);color:white;border-radius:7px;padding:7px 11px;font:bold 1.1rem monospace}
+.tools{gap:14px;font:bold 1rem monospace}
+.tools svg{width:19px;height:19px;vertical-align:middle;margin-right:5px}
+.row{border-bottom:2px dashed #d6d3e4;padding-bottom:18px}
+button,textarea{font:inherit;color:inherit}
+button,summary{font-weight:bold;cursor:pointer}
+button{border:var(--line);border-radius:10px;background:white;padding:10px 15px;box-shadow:2px 3px var(--ink)}
+button:active{transform:translate(2px,2px);box-shadow:none}
+:focus-visible{outline:3px solid #e38a09;outline-offset:4px}
+#memo{font: bold .9rem sans-serif;padding:7px 10px;box-shadow:none;background:#f6f4ff;border:1px solid #d6cfff;color:#512ac4}
+p{line-height:1.95;margin:18px 0;letter-spacing:.025em}
+#story{font-size:1.07rem}
+#rule{background:#f2efff;padding:10px 14px;border-left:4px solid var(--violet);line-height:1.7}
+h3{font-size:1.17rem;line-height:1.7;margin:22px 0 17px}
+#options{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.choice{position:relative;padding:15px;font-size:1.26rem}
+.choice span{position:absolute;left:15px;top:50%;transform:translateY(-50%);background:#eee9ff;border-radius:6px;font:bold 1rem monospace;padding:5px 9px;color:#5428d6}
+@media(hover:hover){.choice:hover,#memo:hover{background:#f0eaff}}
+.choice[aria-pressed=true]{background:var(--violet);color:white}
+.choice[aria-pressed=true] span{background:var(--yellow);color:var(--ink)}
+.primary{margin-top:24px;width:100%;font-size:1.06rem;background:var(--yellow);padding:14px}
+.primary:disabled{background:#ebe9f2;color:#716d81;box-shadow:none;border-color:#ccc9d6;cursor:default}
+footer{font-size:.85rem;margin:21px 3px;color:#635f77}
+details{margin-bottom:25px;background:#fffef5;box-shadow:3px 4px var(--ink)}
+details p:last-child{margin-bottom:0}
+summary{font-size:1.08rem}
+#score{font-size:1.8rem;font-weight:900;color:var(--violet);margin:15px 0 0}
+dialog{width:min(450px,92%)}
+dialog::backdrop{background:#15102e77}
+textarea{width:100%;margin-top:15px;border:1px solid #9891ad;border-radius:6px;padding:12px;line-height:1.6;resize:vertical}
+[hidden]{display:none!important}
+@media(max-width:560px){.row{padding-bottom:14px}h2{font-size:1.05rem;gap:7px}.num{font-size:.95rem;padding:6px}.tools{gap:9px;font-size:.9rem}.tools svg{display:none}#story{font-size:1rem;line-height:1.8}header{margin-bottom:17px}.choice span{left:9px;padding:4px 6px}#options{gap:12px}.choice{padding:12px 0 12px 16px}#rule{padding:9px 11px}footer{font-size:.78rem}}
+@font-face{font-family:Runic;src:url(data:font/ttf;base64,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AHkAIABNAG8AbgBvAHQAeQBwAGUAIABkAGUAcwBpAGcAbgAgAHQAZQBhAG0ALgBoAHQAdABwADoALwAvAHcAdwB3AC4AZwBvAG8AZwBsAGUALgBjAG8AbQAvAGcAZQB0AC8AbgBvAHQAbwAvAGgAdAB0AHAAOgAvAC8AdwB3AHcALgBtAG8AbgBvAHQAeQBwAGUALgBjAG8AbQAvAHMAdAB1AGQAaQBvAFQAaABpAHMAIABGAG8AbgB0ACAAUwBvAGYAdAB3AGEAcgBlACAAaQBzACAAbABpAGMAZQBuAHMAZQBkACAAdQBuAGQAZQByACAAdABoAGUAIABTAEkATAAgAE8AcABlAG4AIABGAG8AbgB0ACAATABpAGMAZQBuAHMAZQAsACAAVgBlAHIAcwBpAG8AbgAgADEALgAxAC4AIABUAGgAaQBzACAARgBvAG4AdAAgAFMAbwBmAHQAdwBhAHIAZQAgAGkAcwAgAGQAaQBzAHQAcgBpAGIAdQB0AGUAZAAgAG8AbgAgAGEAbgAgACIAQQBTACAASQBTACIAIABCAEEAUwBJAFMALAAgAFcASQBUAEgATwBVAFQAIABXAEEAUgBSAEEATgBUAEkARQBTACAATwBSACAAQwBPAE4ARABJAFQASQBPAE4AUwAgAE8ARgAgAEEATgBZACAASwBJAE4ARAAsACAAZQBpAHQAaABlAHIAIABlAHgAcAByAGUAcwBzACAAbwByACAAaQBtAHAAbABpAGUAZAAuACAAUwBlAGUAIAB0AGgAZQAgAFMASQBMACAATwBwAGUAbgAgAEYAbwBuAHQAIABMAGkAYwBlAG4AcwBlACAAZgBvAHIAIAB0AGgAZQAgAHMAcABlAGMAaQBmAGkAYwAgAGwAYQBuAGcAdQBhAGcAZQAsACAAcABlAHIAbQBpAHMAcwBpAG8AbgBzACAAYQBuAGQAIABsAGkAbQBpAHQAYQB0AGkAbwBuAHMAIABnAG8AdgBlAHIAbgBpAG4AZwAgAHkAbwB1AHIAIAB1AHMAZQAgAG8AZgAgAHQAaABpAHMAIABGAG8AbgB0ACAAUwBvAGYAdAB3AGEAcgBlAC4AaAB0AHQAcAA6AC8ALwBzAGMAcgBpAHAAdABzAC4AcwBpAGwALgBvAHIAZwAvAE8ARgBMAAAAAgAAAAAAAP+cADIAAAAAAAAAAAAAAAAAAAAAAAAAAABeAAABAgEDAAMBBAEFAQYBBwEIAQkBCgELAQwBDQEOAQ8BEAERARIBEwEUARUBFgEXARgBGQEaARsBHAEdAR4BHwEgASEBIgEjASQBJQEmAScBKAEpASoBKwEsAS0BLgEvATABMQEyATMBNAE1ATYBNwE4ATkBOgE7ATwBPQE+AT8BQAFBAUIBQwFEAUUBRgFHAUgBSQFKAUsBTAFNAU4BTwFQAVEBUgFTAVQBVQFWAVcBWAFZAVoBWwFcAV0CQ1IETlVMTAd1bmkwMEEwB3VuaTE2QTAHdW5pMTZBMQd1bmkxNkEyB3VuaTE2QTMHdW5pMTZBNAd1bmkxNkE1B3VuaTE2QTYHdW5pMTZBNwd1bmkxNkE4B3VuaTE2QTkHdW5pMTZBQQd1bmkxNkFCB3VuaTE2QUMHdW5pMTZBRAd1bmkxNkFFB3VuaTE2QUYHdW5pMTZCMAd1bmkxNkIxB3VuaTE2QjIHdW5pMTZCMwd1bmkxNkI0B3VuaTE2QjUHdW5pMTZCNgd1bmkxNkI3B3VuaTE2QjgHdW5pMTZCOQd1bmkxNkJBB3VuaTE2QkIHdW5pMTZCQwd1bmkxNkJEB3VuaTE2QkUHdW5pMTZCRgd1bmkxNkMwB3VuaTE2QzEHdW5pMTZDMgd1bmkxNkMzB3VuaTE2QzQHdW5pMTZDNQd1bmkxNkM2B3VuaTE2QzcHdW5pMTZDOAd1bmkxNkM5B3VuaTE2Q0EHdW5pMTZDQgd1bmkxNkNDB3VuaTE2Q0QHdW5pMTZDRQd1bmkxNkNGB3VuaTE2RDAHdW5pMTZEMQd1bmkxNkQyB3VuaTE2RDMHdW5pMTZENAd1bmkxNkQ1B3VuaTE2RDYHdW5pMTZENwd1bmkxNkQ4B3VuaTE2RDkHdW5pMTZEQQd1bmkxNkRCB3VuaTE2REMHdW5pMTZERAd1bmkxNkRFB3VuaTE2REYHdW5pMTZFMAd1bmkxNkUxB3VuaTE2RTIHdW5pMTZFMwd1bmkxNkU0B3VuaTE2RTUHdW5pMTZFNgd1bmkxNkU3B3VuaTE2RTgHdW5pMTZFOQd1bmkxNkVBB3VuaTE2RUIHdW5pMTZFQwd1bmkxNkVEB3VuaTE2RUUHdW5pMTZFRgd1bmkxNkYwB3VuaTE2RjEHdW5pMTZGMgd1bmkxNkYzB3VuaTE2RjQHdW5pMTZGNQd1bmkxNkY2B3VuaTE2RjcHdW5pMTZGOAAAAAAAAQAAAAA=)}
+body{font-family:Runic,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+p{white-space:pre-wrap;margin:14px 0}
+#intro{text-align:center;padding:36px clamp(18px,5vw,48px)}
+#intro h2{display:block;font-size:clamp(1.55rem,4vw,2rem);line-height:1.55}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:28px 0;border-block:2px dashed #d6d3e4;padding:22px 0}
+.stats div+div{border-left:1px solid #d6d3e4}
+.stats b{display:block;font:900 clamp(1.7rem,6vw,2.4rem) monospace;color:var(--violet);margin-top:7px}
+#intro p{text-align:left}small,footer{font-size:.875rem;line-height:1.7;color:#57536c}
+#intro .primary{margin:12px 0 22px}
+#track{display:flex;gap:5px;margin:18px 0}
+#track i{height:6px;background:#ebe8f6;flex:1;border-radius:5px}
+#track .past{background:var(--violet)}#track .here{background:var(--yellow)}
+.num{font:700 .95rem sans-serif;white-space:nowrap}
+summary{line-height:1.6}
+#story p:last-child,#review p:last-child{margin-bottom:16px}
+#options{margin-top:20px}
+#options.stack{grid-template-columns:1fr}
+.stack .choice{font-size:1rem;text-align:left;padding-left:58px;line-height:1.6}
+#options.runes button{font-size:2rem}
+#options.checks{display:flex;flex-direction:column;gap:9px}
+label{display:flex;gap:11px;align-items:center;padding:13px;border:1px solid #ccc6de;border-radius:9px;cursor:pointer;line-height:1.55}
+label:has(:checked){background:#f1ecff;border-color:var(--violet)}
+label:has(:disabled){background:#eeeef4;border-color:#bbb;cursor:default}
+input[type=checkbox]{flex:none;width:21px;height:21px;accent-color:var(--violet);margin:0}
+input[type=text],textarea{background-color:#fff;color:var(--ink);-webkit-text-fill-color:currentColor;caret-color:currentColor}
+input[type=text]::placeholder,textarea::placeholder{color:#625c75;opacity:1;-webkit-text-fill-color:currentColor}
+input[type=text]:focus,textarea:focus{outline:3px solid var(--violet);outline-offset:2px}
+@media (forced-colors:active){
+ input[type=text],textarea{background-color:Field;color:FieldText;border-color:FieldText}
+ input[type=text]::placeholder,textarea::placeholder{color:GrayText}
+ input[type=text]:focus,textarea:focus{outline-color:Highlight}
+}
+input[type=text],textarea{display:block;font:inherit;border:2px solid #938ba9;border-radius:9px;width:100%;padding:14px;margin:12px 0 0}
+#drawing{display:block;margin:auto;width:min(100%,420px);height:auto;cursor:zoom-in}
+#drawing.large{width:100%;cursor:zoom-out}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:center;margin:16px 0}
+.pair svg{display:block;width:76px;margin:10px auto}
+.pair b{display:block;line-height:1.55}
+.grid{margin:18px auto;display:grid;grid-template-columns:repeat(3,1fr);width:min(100%,265px);background:var(--ink);gap:2px;border:var(--line)}
+.grid div{background:#f8f6ff;aspect-ratio:1;display:grid;place-content:center;font-size:2rem}
+.clown{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #eee;line-height:1.6}
+.clown svg{width:42px;flex:none}
+
+
+.stage{padding:14px;background:var(--ink);color:white;border-radius:10px}
+
+table{border-collapse:collapse;width:100%;font-size:.93rem}td,th{border:1px solid #ccc;padding:7px;text-align:left}
+#score{text-align:center;font-size:2.2rem;line-height:1.6}
+#report{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:15px 0}
+#report b{border-radius:7px;padding:6px;font-size:.9rem;background:#eee}
+#report .yes{background:#dbf6ea;color:#135e46}
+#report .no{background:#ffe3e9;color:#932043}
+#end small{display:block;margin:17px 0}
+#copy{width:100%;margin-top:14px}
+#mine{border-left:4px solid var(--violet);background:#f4f1ff;padding:14px;white-space:pre-wrap}
+#end h3{margin-top:17px}
+#retry{margin-top:15px}
+@media(max-width:560px){.num{font-size:.8rem;padding:7px}h2{font-size:1rem;gap:6px}.choice{font-size:1.08rem}.choice span{font-size:.86rem}.stack .choice{padding-left:42px}.stats{font-size:.9rem}#memo{padding:6px}.pair{font-size:.94rem}.tools{gap:4px}.tools #timer{display:none}.stage{padding:10px}footer{display:block}}
+.counter{display:block;text-align:right;margin-top:5px;font-variant-numeric:tabular-nums}
+.counter.over{font-weight:700;color:#a82340}
+#entry[aria-invalid=true]{border-color:#a82340}
+
+#modes button{padding:15px}
+#modes [aria-pressed=true]{background:var(--violet);color:white}
+#sharedScore{font-weight:900;color:var(--violet);font-size:2rem;text-align:center;margin:24px 0}
+#response,.warn{background:#fff3cb;padding:12px;border-radius:8px}
+#share{font-size:1rem;line-height:1.55;word-break:break-all}
+#guide details{box-shadow:none;padding:16px;margin:22px 0}#preview{color:var(--violet);font-weight:bold}
+#prefs{margin:18px 0;text-align:left}
+#prefs label{align-items:flex-start;font-size:.94rem}
+#prefs input{margin-top:2px}
+#prefs small{display:block;margin:4px 0 0}
+#pastScores{margin:15px 0;padding:14px;background:#f8f6ff;box-shadow:none;border:1px solid #d6d3e4}
+#pastScores summary{font-size:1rem}
+#rows{padding:0;margin:8px 0 0;list-style:none;max-height:245px;overflow:auto}
+#rows li{display:flex;align-items:center;flex-wrap:wrap;gap:8px 15px;padding:9px 0;border-top:1px dashed #c2bdd8;font-size:.93rem}
+#historyBar{margin-top:20px}
+#review .primary{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom));z-index:1}
+#review h2{font-size:1.15rem}
+#duration,#sharedDuration{margin-top:6px;font-weight:bold;font-variant-numeric:tabular-nums}
+.labels{white-space:pre-line;line-height:1.65;margin-top:6px}
+#clock{color:var(--yellow);font:bold 1.85rem monospace;letter-spacing:.06em}
+button.stage,button.stage:active{position:relative;display:block;width:100%;padding:12px 42px;text-align:center;line-height:1.6;cursor:default;box-shadow:none;transform:none;touch-action:manipulation;user-select:none}
+.stage:before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:23px;height:39px;border:2px solid white;border-bottom-width:3px;background:radial-gradient(circle at 76% 53%,var(--yellow) 2px,transparent 2.5px)}
+#clock{display:block}
+.durationFields{display:flex;align-items:center;gap:12px;justify-content:center;margin-bottom:10px}
+.durationFields input[type=text]{width:clamp(4rem,23vw,8rem);text-align:center;margin:0;font-size:1.25rem}
+</style>
+<main>
+<header><div><div class="tag">IQ クイズ</div><h1>認知<span>ブレイク！</span></h1></div>
+<canvas id="art" width="52" height="32" aria-hidden="true"></canvas></header>
+<article id="intro">
+<h2>その答え、本当に合ってる？</h2>
+<div class="stats"><div>問題数<b>10</b></div><div>各問の配点<b>16</b></div><div>最高認知IQ<b>160</b></div></div>
+<p>問題に合わせて、選択肢を選ぶか答えを入力してください。回答を送信すると、次の画面で解説が読めます。送信後の変更はできません。</p>
+<section id="prefs">
+<div id="cookieOptions"><label><input id="allowCookie" type="checkbox"><span>Cookieでスコア履歴の保存を許可する
+<small>このブラウザで挑戦日時・スコア・戻った回数・合計挑戦時間を最大90日間、直近20回分保存します。解答本文はCookieに含みません。許可なしでも遊べます。チェックを外すと履歴を削除します。</small></span></label></div>
+<small id="cookieNote" role="status"></small>
+<details id="pastScores" hidden><summary>これまでの挑戦</summary><ul id="rows"></ul></details>
+</section>
+<button class="primary" id="begin">クイズを始める</button>
+<small>認知IQはこのクイズ独自の娯楽スコアです。正式な知能検査ではありません。</small>
+</article>
+<section id="review" aria-live="polite"></section>
+<article hidden id="quiz">
+<div class="row"><h2><b class="num" id="number"></b><span id="title"></span></h2>
+<div class="tools"><span id="timer"></span><button id="memo">メモ</button></div></div>
+<div id="track"></div><div id="story"></div><div id="visual"></div><h3 id="prompt"></h3>
+<div id="options"></div>
+<button id="submit" class="primary" disabled>回答する</button>
+</article>
+<article hidden id="end">
+<h2><b class="num">FINAL</b>最後の答えを聞きますか？</h2>
+<div class="pair" id="modes"><button id="yes">聞く</button><button id="no">聞かない</button></div>
+<div hidden id="output">
+<div id="score" aria-live="polite"></div><center id="total"></center><center id="duration"></center><center class="labels" id="modeLabel"></center><div id="report"></div>
+<div id="withAnswer">
+<h3>全員で判定してください！</h3>
+<p id="mine"></p>
+<p>解答付きリンクを開くと、作者の解説と回答例を確認できます。</p><p class="warn">注意　共有リンクにはあなたの最終解答が含まれます。個人情報が入っている場合は「聞かない」を選んでください。</p>
+</div>
+<p id="withoutAnswer">このリンクには最終解答も解説も含まれません。</p>
+<small>αはFINALの未確定分（16点）。認知IQはこのクイズ独自の娯楽スコアです。正式な知能検査ではありません。</small>
+<h3>コピペ用テンプレート</h3>
+<textarea id="share" aria-label="共有文のプレビュー" readonly rows="6"></textarea>
+<p><a id="preview" target="_blank" rel="noopener noreferrer">リンク先を確認する</a></p><button id="copy">共有文をコピー</button><div role="status" id="notice"></div>
+<button class="primary" id="retry">もう一度挑戦する</button>
+</div></article>
+<article hidden id="linked">
+<h2>挑戦者の結果</h2><div id="sharedScore"></div><center id="sharedBacks"></center><center id="sharedDuration"></center><center class="labels" id="linkedLabel"></center>
+<button class="primary" id="play">貴方も挑戦する</button>
+<div id="judge"><h3>FINAL　トラブル対処</h3><p id="scenario"></p><h3>挑戦者の解答</h3><p id="response"></p><h3>全員で判定してください！</h3></div>
+<div id="guide"></div>
+<small>αはFINALの未確定分（16点）。認知IQは娯楽用のスコアです。</small>
+</article>
+<div id="historyBar"></div><footer>出題・企画　ALLELSE</footer></main>
+<dialog id="notes"><h2>考えるためのメモ</h2><textarea rows="8" id="scratch" aria-label="メモ"></textarea><button class="primary" id="closeNotes">閉じる</button></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const ctx=$('art').getContext('2d');
+const colors=['','#201d33','#7645ff','#b59eff','#ffdf50','#fff'];
+function rect(x,y,w,h,c){ctx.fillStyle=colors[c];ctx.fillRect(x,y,w,h)}
+const sprite=[
+'00001111011110000',
+'00113332133322100',
+'01333222122332210',
+'01232221222223210',
+'13222222122222221',
+'13221112221112221',
+'01211511211511210',
+'12211111211111221',
+'13221112221112221',
+'01222222222222210',
+'00122221412222100',
+'00011111411111000',
+'00000014441000000',
+'00000144410000000',
+'00000014100000000'];
+sprite.forEach((r,y)=>[...r].forEach((c,x)=>{if(+c)rect(9+x*2+(y===7?3:y===8?-2:0),1+y*2,2,2,+c)}));
+for(const [x,y] of [[4,8],[46,22],[7,26],[47,4]]){rect(x-2,y,5,1,1);rect(x,y-2,1,5,1);rect(x-1,y-1,3,3,4)}
+rect(0,15,8,2,2);rect(4,18,3,2,3);rect(47,15,5,2,2);rect(43,12,4,2,3);
+
+</script><script>
+const questions = [
+  {
+    "id": "Q01",
+    "title": "論理的推論",
+    "story": "あなたが友人にした話を、その友人がその友人の友人に話しました。\nその友人が疑問に思いその友人の友人に相談したところ「俺の友人がその話を知ってるかも」と言ったのでその友人に任せてみました。その友人がその友人の友人に話を振ってみた結果、あなたが話していたことだとわかり、そのあなたの友人はあなたに話が広がっているという話を振りました。\n\nただし、直接的に「友人」という単語で（A→B、B→A）ループは発生させてません。",
+    "prompt": "登場人物はあなた含め、最低何人で成立するか答えなさい。",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "7"
+    ],
+    "solution": "3人",
+    "explanation": "あなたがAさんに話す。\nAさんがBさんに話す。\nBさんが疑問に思い、Bさんの友人であるあなたに相談する。\nあなたが「忘れててAさんに聞いてみる」と言う。\nAさん「お前がした話だよ！！！」\n\n以上です。\n\n直接的な2人のループは禁止されていても、3人を経由するループは禁止されていません。また、あなたが自分のした話を覚えているとは一言も書いていません。"
+  },
+  {
+    "id": "Q02",
+    "title": "応用問題",
+    "story": "スイッチを押してから45分後に開けないと開かない扉、そして1時間で燃え尽きる線香が2本あります。\n\nこれとマッチだけで45分を測ってください。",
+    "twist": "これに正解し、正規手順で45分を測り切る直前に声がしました。\n\n「ああ、すまない！　線香を横にして燃やしたな？\nどうもそれだと55分で燃え尽きるようになっていたようだ。\n仕方ない、誤差を補填してやろう。何分何秒ほしい？」\n\n扉に、ロスタイムタイマーが出ました。動いています。",
+    "prompt": "",
+    "options": [],
+    "solution": "3分45秒",
+    "explanation": "本当の45分が来る前に解答してください。後半の問題が出た瞬間から、あなたの持ち時間も3分45秒でした。\n\n45分は1時間の3/4。線香が5分早く燃え尽きるなら、ずれもその3/4です。\n5分 × 3/4 ＝ 225秒 ＝ 3分45秒。\n\n正規手順でも計算してみましょう。1本目は両端、2本目は片端に同時に火をつけます。1本目が燃え尽きたら、2本目の反対側にも火をつけます。\n\n通常は30分＋15分＝45分。横にした場合は27分30秒＋13分45秒＝41分15秒です。\n\n扉の時計が示すのは解答に使った時間。聞かれたのは線香で測った時間のずれなので、時計が進んでも答えは変わりません。"
+  },
+  {
+    "id": "Q03",
+    "title": "人間証明",
+    "story": "「人間である証明に必要な場所を考えて、適切なチェックを入れてください」\n（ただし、ロボットであるボタンは確定済み）",
+    "prompt": "",
+    "options": [
+      "私はBOTではありません",
+      "私は人間です",
+      "私はロボットです",
+      "私は自動処理です",
+      "私は考えてチェックを入れています",
+      "私はこのリストの他の内容に全て同意しません"
+    ],
+    "solution": "③④⑥のみ",
+    "explanation": "「ボタンは同意、内容は否定」で解釈します。\n\n6番目の項目を選択すると、本問の解釈上、他のチェック済み項目への同意の意味が反転します。\n\n| 項目 | 反転した状態でチェックした意味 |\n|---|---|\n| ① 私はBOTではありません | 私はBOTです |\n| ② 私は人間です | 私は人間ではありません |\n| ③ 私はロボットです | 私はロボットではありません |\n| ④ 私は自動処理です | 私は自動処理ではありません |\n| ⑤ 私は考えてチェックを入れています | 私は考えてチェックを入れていません |\n\n①は押したくなるかもしれませんが、③を否定するための解釈を①にも適用すると、BOTであると宣言してしまいます。\n自分に都合のいい項目だけ解釈を切り替えてはいけません。\n一貫した解釈を要求した正解を求めています。"
+  },
+  {
+    "id": "Q04",
+    "title": "ラベル認識",
+    "story": "2つの扉が見えます。それらの2つの名前は「正直者の扉」と「嘘つきの扉」です。\nそれぞれの扉のメッセージを見てどちらが「正直者の扉」なのかを当ててください。\nただし「正直者の扉」は嘘をつきません。",
+    "prompt": "正直者の扉は？",
+    "options": [
+      "左の扉",
+      "右の扉",
+      "決定不能"
+    ],
+    "solution": "左の扉",
+    "explanation": "右の扉は「嘘つきの扉」という名前ですが、嘘をつくという条件は含まれておりません。ただの名前でありラベルです。\n左の扉が正直者なら両方のメッセージは真で成立します。右の扉が正直者なら自分の発言が偽になるので成立しません。\n\nラベルと条件を分離できるかの問題でした。"
+  },
+  {
+    "id": "Q05",
+    "title": "数学的推論",
+    "story": "次の規則を見て？に入る数字を答えなさい。\n\n1、1.2599、1.4422、1.5874、1.7099、1.8171、1.9129、？",
+    "prompt": "",
+    "options": [
+      "1.9985",
+      "2.0087",
+      "2",
+      "2.0002"
+    ],
+    "solution": "2",
+    "explanation": "自然数の立方根を順番に並べた数列です。\n\n³√1 ＝ 1\n³√2 ≒ 1.2599\n³√3 ≒ 1.4422\n³√4 ≒ 1.5874\n³√5 ≒ 1.7099\n³√6 ≒ 1.8171\n³√7 ≒ 1.9129\n³√8 ＝ 2\n\nあんまり覚えてない計算可能規則で、選択肢の正解が不安になります。そこを突破できるかどうかの問題でした。"
+  },
+  {
+    "id": "Q06",
+    "title": "図形認識",
+    "story": "下の画像に正方形は何個ありますか？",
+    "prompt": "",
+    "options": [],
+    "solution": "20個",
+    "explanation": "24個の点をつないだ図形です。\n田の字が傾いた状態で2つあるので、10個。\n＋字が傾いた状態で2つあるので、10個。\n合計20個です。\n\n他は微妙に傾いてますｗ\n\n※作者が微妙に間違えていた場合は報告してください。"
+  },
+  {
+    "id": "Q07",
+    "title": "認知を疑う",
+    "story": "悪魔が現れて問題を出してきました。\n「この2つのコップ、AとBにはそれぞれ3分の1ずつの液体が入っている。\nこのうちの片方はそのまま飲んだら死ぬ。\nコップの液体を飲んで死ななければお前の勝ちだ！\nただ、それだけでは答えれるわけないので、\n『1つだけ、私が答えれる質問ならどんな質問でも正直に答えてやろう。』\nこれで、ちゃんとクリアできるぞ？」\n\n（ちなみに、どちらのコップも単独で毒です。）",
+    "prompt": "悪魔に対する質問についてどうすればいいですか？",
+    "options": [
+      "クリアできない",
+      "100%クリアできる質問がある",
+      "100%クリアできる質問は無い",
+      "悪魔を論破して問題を無効にするしかない"
+    ],
+    "solution": "100%クリアできる質問がある",
+    "explanation": "「答えを教えてください」\n\nこれでクリアできます。YES／NOだとも言われてません。\nちなみに、可能性は存在します。両方を混ぜた場合、中和されるという架空の設定ならクリアできます。\n\n何も違反してないけど、そんな質問していいのかと言う認知を疑う問題でした。"
+  },
+  {
+    "id": "Q08",
+    "title": "9マス法則",
+    "story": "？の答を選びなさい。",
+    "prompt": "",
+    "options": [
+      "ᛁ",
+      "ᛆ",
+      "ᚿ",
+      "ᛮ"
+    ],
+    "solution": "ᛁ",
+    "explanation": "アングロサクソンルーンでABCDEFGHIです。\n\n【ABC】\n\n\n他は違う系統のルーンの違う文字です。\n知るかボケ！という言語依存でした。"
+  },
+  {
+    "id": "Q09",
+    "title": "論理思考",
+    "story": "「貴方が部屋に入るとピエロが5人います」",
+    "prompt": "この部屋で本当のことを言ってるのは何人か言いなさい。",
+    "options": [
+      "全員嘘",
+      "1人",
+      "2人",
+      "3人",
+      "全員本当"
+    ],
+    "solution": "2人",
+    "explanation": "あなたもこの部屋にいます。\n1人と宣言した瞬間、Bとあなたの2人の正解が出て矛盾します。\n2人と宣言すればCとあなたの発言が真となり、矛盾しません。"
+  },
+  {
+    "id": "Q10",
+    "title": "トラブル対処",
+    "story": "神様「君はいい子だから天国への試練はすごく簡単にしてあげる」「そこの天使よ、この子の問いにちゃんと答えるんじゃぞ」\n\n天使「へーい」\n\n神様「返事は『はい』！　わかったな！」\n\n天使「はい！」（神様：あ）\n\n神様「君が頭がいいからきっと大丈夫がんばってね」\n\n\n「はい」としか返せない天使に、天国への道を教えてもらってください。ただし……\n\n- 道は3本（左・真ん中・右）のうち、1本だけが天国に通じている。選んだら戻れません。\n- 天使は協力的で、嘘はつきません。\n- ただし、返答は「はい」の一言しか許されていません。\n- 天使はその場を動かず、身振り手振りはできません。\n- あなたができるのは1回の質問のみです。\n\nどの道が天国へ続いているか、100%特定すること。\n\n回答欄に入力してください。",
+    "prompt": "",
+    "options": [],
+    "solution": "",
+    "explanation": "「はい」としか答えられません。身振り手振りができませんが、他の方法ができないとは言ってません。\n回答はたくさんあります。\n\n例：左だったら1秒後、真ん中だったら5秒後、右だったら10秒後に「はい」と言ってください。\n\n例：左だったら「ド」、真ん中だったら「ミ」、右だったら「ソ」の音階で「はい」と言ってください。"
+  }
+];
+
+</script><script>
+function digits(v){return v.trim().replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-65248))}
+function validPair(pair){
+ return Array.isArray(pair)&&pair.length===2&&pair.every(v=>typeof v==='string'&&/^[0-9]+$/.test(digits(v)))&&
+  answerAllowed(pair.join(''))&&Number(digits(pair[1]))<60;
+}
+function isQ02Correct(pair){
+ return validPair(pair)&&Number(digits(pair[0]))===3&&Number(digits(pair[1]))===45;
+}
+function correct(n,v){
+ switch(n){
+ case 2:return isQ02Correct(v);
+ case 3:return v==='001101';
+ case 6:return /^0*20\s*個?$/.test(v.normalize('NFKC').trim());
+ case 10:return null;
+ default:return v===({1:0,4:0,5:2,7:1,8:0,9:2})[n];
+ }
+}
+function tally(s){return s.answers.slice(0,9).filter(a=>a.ok).length}
+function doorOpen(start,now){return now-start>=225000&&now-start<226000}
+function expired(start,now){return now-start>=226000}
+
+// Count before compatibility normalization, preserving half-width kana.
+function answerUnits(raw){
+ let units=0;
+ for(const c of raw.normalize('NFC')){
+  units+=/[\u0000-\u007f\uff61-\uff9f\uffa0-\uffdc\uffe8-\uffee]/u.test(c)?1:2;
+ }
+ return units;
+}
+const answerLimit=100;
+function answerAllowed(raw){
+ return raw.trim()!==''&&answerUnits(raw)<=answerLimit;
+}
+
+</script><script>
+function durationLabel(seconds){
+ const h=Math.floor(seconds/3600),m=Math.floor(seconds/60)%60;
+ return '合計挑戦時間 '+(h?h+'時間':'')+m+'分'+String(seconds%60).padStart(2,'0')+'秒';
+}
+function elapsedSeconds(start,end){
+ return Math.max(0,Math.floor((end-start)/1000));
+}
+function scoreLabel(count,door){
+ return '認知IQ '+count*16+(door?'i':'')+'＋α';
+}
+function resultLink(base,count,answer,backs,seconds,prior,door){
+ const args=new URLSearchParams({score:String(count*16)});
+ if(door)args.set('i','1');
+ if(backs!=null)args.set('back',String(backs));
+ if(seconds!=null)args.set('time',String(seconds));
+ if(typeof prior==='boolean')args.set('prior',prior?'1':'0');
+ if(answer!==null)args.set('answer',answer);
+ return base+'#'+args;
+}
+function parseResult(hash){
+ if(!hash.startsWith('#score='))return null;
+ const p=new URLSearchParams(hash.slice(1)),s=p.get('score'),a=p.get('answer');
+ if(!/^(0|[1-9]\d{0,2})$/.test(s)||Number(s)>144||Number(s)%16||
+    (a!==null&&!answerAllowed(a)))return {error:true};
+ const data={count:Number(s)/16,answer:a};
+ if(p.get('i')==='1'&&data.count>0)data.door=true;
+ if(/^\d{1,9}$/.test(p.get('back')))data.backs=Number(p.get('back'));
+ if(/^\d{1,12}$/.test(p.get('time')))data.seconds=Number(p.get('time'));
+ if(['0','1'].includes(p.get('prior')))data.prior=p.get('prior')==='1';
+ return data;
+}
+function template(base,count,answer,backs,seconds,prior,door){
+ const lines=['IQクイズ：認知ブレイク！',scoreLabel(count,door)];
+ if(backs!=null)lines.push('戻った回数 '+backs+'回');
+ if(seconds!=null)lines.push(durationLabel(seconds));
+ lines.push(...finalLabels(answer,prior));
+ if(answer!==null)lines.push('天国への道はどれ？ 私の解答はリンク先で。全員で判定してください！');
+ lines.push(resultLink(base,count,answer,backs,seconds,prior,door));
+ return lines.join('\n');
+}
+
+function finalLabels(answer,prior){
+ const labels=['共有：FINALを'+(answer===null?'聞いてない':'聞いた')];
+ if(typeof prior==='boolean')labels.push('挑戦前の共有ページで解説を'+(prior?'開いた':'開いていない'));
+ return labels;
+}
+
+</script><script>
+const cookieName='ninchi_scores_v1';
+const lifetime=90*86400;
+function readScores(){
+ try{
+  const item=document.cookie.split(/;\s*/).find(x=>x.startsWith(cookieName+'='));
+  if(!item)return null;
+  const rows=JSON.parse(decodeURIComponent(item.slice(cookieName.length+1)));
+  if(!Array.isArray(rows))return null;
+  return rows.filter(r=>Array.isArray(r)&&Number.isSafeInteger(r[0])&&r[0]>Date.now()-lifetime*1000&&
+   Number.isInteger(r[1])&&r[1]>=0&&r[1]<=9&&Number.isSafeInteger(r[2])&&r[2]>=0).slice(0,20);
+ }catch{return null}
+}
+function storeScores(rows){
+ try{
+  const encoded=rows===null?'':encodeURIComponent(JSON.stringify(rows));
+  document.cookie=cookieName+'='+encoded+'; Path=/; SameSite=Lax; Max-Age='+(rows===null?0:lifetime)+(location.protocol==='https:'?'; Secure':'');
+  return JSON.stringify(readScores())===JSON.stringify(rows);
+ }catch{return false}
+}
+function paintScores(){
+ const rows=readScores();
+ $('allowCookie').checked=rows!==null;
+ $('pastScores').hidden=!rows?.length;
+ $('rows').replaceChildren();
+ for(const [id,count,backs,seconds,door] of rows??[]){
+  const li=add($('rows'),'li');
+  add(li,'span',new Date(id).toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}));
+  add(li,'b',scoreLabel(count,door));
+  add(li,'span','戻った回数 '+backs+'回');
+  if(Number.isSafeInteger(seconds)&&seconds>=0)add(li,'span',durationLabel(seconds));
+ }
+}
+function recordScore(){
+ const rows=readScores();
+ if(rows===null||!state?.id||state.answers.length!==10)return;
+ const list=[[state.id,tally(state),state.backs,state.seconds??null,!!state.answers[1].door],...rows.filter(r=>r[0]!==state.id)].slice(0,20);
+ if(!storeScores(list))$('cookieNote').textContent='履歴を保存できませんでした。';
+ paintScores();
+}
+$('allowCookie').onchange=()=>{
+ const enabled=$('allowCookie').checked;
+ const ok=storeScores(enabled?(readScores()??[]):null);
+ $('cookieNote').textContent=ok?(enabled?'保存を許可しました。':'保存を停止して履歴を削除しました。'):'Cookieを変更できません。このブラウザの設定をご確認ください。';
+ if(ok&&enabled)recordScore();
+ paintScores();
+};
+if(location.protocol==='file:'){
+ $('cookieOptions').hidden=true;
+ $('cookieNote').textContent='ファイルを直接開いた場合はCookie履歴を利用できません。Web版でご利用ください。';
+}
+window.addEventListener('focus',paintScores);
+
+// Add one entry per actual step. Traversal never replays an answer.
+function markStep(first=false){
+ try{
+  if(first){
+   state.position=0;
+   history.replaceState({nbRun:state.id,nbStep:0},'');
+  }
+  const step=(state.position??0)+1;
+  history.pushState({nbRun:state.id,nbStep:step},'');
+  state.position=step;
+  save();
+ }catch{}
+}
+function visitStep(next){
+ if(!state?.id||state.answers.length>=10||next?.nbRun!==state.id||location.hash)return;
+ if(next.nbStep<state.position)state.backs++;
+ state.position=next.nbStep;
+ save();
+}
+window.addEventListener('popstate',event=>visitStep(event.state));
+
+</script><script>
+const key='ninchi-10-incense-v1';
+let state=null, interval, composing=false, value=null;
+try{state=JSON.parse(sessionStorage.getItem(key))}catch{}
+function save(){try{sessionStorage.setItem(key,JSON.stringify(state))}catch{}}
+function add(parent,tag,text,cls){
+ const el=document.createElement(tag);
+ if(text!=null)el.textContent=text;
+ if(cls)el.className=cls;
+ parent.append(el);return el;
+}
+function grid(parent,explain){
+ const g=add(parent,'div',null,'grid');
+ [...'ᚪᛒᚳᛞᛖᚠᚷᚻᛁ'].forEach((r,i)=>add(g,'div',explain?r+' '+'ABCDEFGHI'[i]:i===8?'？':r))
+}
+function prose(parent,text){
+ for(const part of text.split(/\n{2,}/)){
+ if(part==='【ABC】')grid(parent,true);
+ else if(part.startsWith('|')){
+ const table=add(parent,'table');
+ part.split('\n').forEach((row,i)=>{
+ if(i===1)return;
+ const tr=add(table,'tr');row.split('|').slice(1,-1).forEach(c=>add(tr,i?'td':'th',c.trim()))
+ })
+ }else add(parent,'p',part);
+ }
+}
+function draw(n){
+ const box=$('visual');
+ if(n===6){
+ const img=add(box,'img');img.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0wLjIgLTAuMiA2LjQgNi40IiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLmraPmlrnlvaLjga7lgIvmlbDjgpLmlbDjgYjjgovlm7PlvaIiPgogIDxyZWN0IHg9Ii0wLjIiIHk9Ii0wLjIiIHdpZHRoPSI2LjQiIGhlaWdodD0iNi40IiBmaWxsPSJ3aGl0ZSIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzExMSIgc3Ryb2tlLXdpZHRoPSIwLjAyMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0gMCAxIEwgMSAyIi8+CiAgICA8cGF0aCBkPSJNIDAgMSBMIDEgNCIvPgogICAgPHBhdGggZD0iTSAwIDEgTCAyIDUiLz4KICAgIDxwYXRoIGQ9Ik0gMCAxIEwgNiAzIi8+CiAgICA8cGF0aCBkPSJNIDAgMyBMIDEgNiIvPgogICAgPHBhdGggZD0iTSAwIDMgTCA0IDUiLz4KICAgIDxwYXRoIGQ9Ik0gMCAzIEwgNiA1Ii8+CiAgICA8cGF0aCBkPSJNIDAgNSBMIDEgNiIvPgogICAgPHBhdGggZD0iTSAwIDUgTCAzIDYiLz4KICAgIDxwYXRoIGQ9Ik0gMSAwIEwgMCAxIi8+CiAgICA8cGF0aCBkPSJNIDEgMCBMIDAgMyIvPgogICAgPHBhdGggZD0iTSAxIDAgTCAyIDEiLz4KICAgIDxwYXRoIGQ9Ik0gMSAwIEwgMyA2Ii8+CiAgICA8cGF0aCBkPSJNIDEgMCBMIDQgMSIvPgogICAgPHBhdGggZD0iTSAxIDAgTCA1IDIiLz4KICAgIDxwYXRoIGQ9Ik0gMSAyIEwgMCA1Ii8+CiAgICA8cGF0aCBkPSJNIDEgMiBMIDEgNCIvPgogICAgPHBhdGggZD0iTSAxIDIgTCAzIDYiLz4KICAgIDxwYXRoIGQ9Ik0gMSAyIEwgNSA0Ii8+CiAgICA8cGF0aCBkPSJNIDEgNCBMIDAgNSIvPgogICAgPHBhdGggZD0iTSAxIDQgTCA1IDYiLz4KICAgIDxwYXRoIGQ9Ik0gMiAxIEwgMCA1Ii8+CiAgICA8cGF0aCBkPSJNIDIgMSBMIDQgMSIvPgogICAgPHBhdGggZD0iTSAyIDEgTCA0IDUiLz4KICAgIDxwYXRoIGQ9Ik0gMiAxIEwgNiAzIi8+CiAgICA8cGF0aCBkPSJNIDIgNSBMIDEgNiIvPgogICAgPHBhdGggZD0iTSAyIDUgTCA0IDUiLz4KICAgIDxwYXRoIGQ9Ik0gMiA1IEwgNSA2Ii8+CiAgICA8cGF0aCBkPSJNIDMgMCBMIDAgMSIvPgogICAgPHBhdGggZD0iTSAzIDAgTCAxIDQiLz4KICAgIDxwYXRoIGQ9Ik0gMyAwIEwgMSA2Ii8+CiAgICA8cGF0aCBkPSJNIDMgMCBMIDUgNCIvPgogICAgPHBhdGggZD0iTSAzIDAgTCA1IDYiLz4KICAgIDxwYXRoIGQ9Ik0gMyAwIEwgNiAxIi8+CiAgICA8cGF0aCBkPSJNIDQgMSBMIDAgMyIvPgogICAgPHBhdGggZD0iTSA0IDEgTCAyIDUiLz4KICAgIDxwYXRoIGQ9Ik0gNCAxIEwgNiA1Ii8+CiAgICA8cGF0aCBkPSJNIDQgNSBMIDEgNiIvPgogICAgPHBhdGggZD0iTSA0IDUgTCA1IDYiLz4KICAgIDxwYXRoIGQ9Ik0gNSAwIEwgMSAyIi8+CiAgICA8cGF0aCBkPSJNIDUgMCBMIDIgMSIvPgogICAgPHBhdGggZD0iTSA1IDAgTCAzIDYiLz4KICAgIDxwYXRoIGQ9Ik0gNSAwIEwgNCAxIi8+CiAgICA8cGF0aCBkPSJNIDUgMCBMIDYgMSIvPgogICAgPHBhdGggZD0iTSA1IDAgTCA2IDMiLz4KICAgIDxwYXRoIGQ9Ik0gNSAyIEwgMSA0Ii8+CiAgICA8cGF0aCBkPSJNIDUgMiBMIDMgNiIvPgogICAgPHBhdGggZD0iTSA1IDIgTCA1IDQiLz4KICAgIDxwYXRoIGQ9Ik0gNSAyIEwgNiA1Ii8+CiAgICA8cGF0aCBkPSJNIDUgNCBMIDEgNiIvPgogICAgPHBhdGggZD0iTSA1IDQgTCA2IDUiLz4KICAgIDxwYXRoIGQ9Ik0gNiAxIEwgMCAzIi8+CiAgICA8cGF0aCBkPSJNIDYgMSBMIDQgNSIvPgogICAgPHBhdGggZD0iTSA2IDEgTCA1IDIiLz4KICAgIDxwYXRoIGQ9Ik0gNiAxIEwgNSA0Ii8+CiAgICA8cGF0aCBkPSJNIDYgMyBMIDAgNSIvPgogICAgPHBhdGggZD0iTSA2IDMgTCAyIDUiLz4KICAgIDxwYXRoIGQ9Ik0gNiAzIEwgNSA2Ii8+CiAgICA8cGF0aCBkPSJNIDYgNSBMIDMgNiIvPgogICAgPHBhdGggZD0iTSA2IDUgTCA1IDYiLz4KICA8L2c+Cjwvc3ZnPgo=';img.id='drawing';img.alt='正方形の個数を数える図形';
+ img.onclick=()=>img.classList.toggle('large');
+ add(box,'small','図をタップして拡大・縮小');
+ }
+ if(n===8)grid(box,false);
+ if(n===4||n===7){
+ const pair=add(box,'div',null,'pair');
+ for(let i=0;i<2;i++){
+ const part=add(pair,'div');
+ part.innerHTML='<svg aria-hidden="true" viewBox="0 0 80 104" stroke="#201d33" stroke-width="3">'+(n===4?
+ '<path fill="#c7b9ff" d="M5 100V4H75V100Z"/><path fill="#8456ef" d="M11 100V10H69V100Z"/><path fill="#a280ff" d="M20 19H60V46H20ZM20 60H60V90H20Z"/><circle fill="#ffdf50" cx="'+(i?19:61)+'" cy="53" r="5"/>':
+ '<rect x="10" y="7" width="60" height="90" rx="2" fill="#f3f1ff"/><path fill="#986afa" d="M10 67H70V97H10Z"/><path d="M19 18v32" stroke="white" stroke-width="6"/>')+'</svg>';
+ add(part,'b',n===4?['左の扉「右の扉は嘘をついていない」','右の扉「左の扉は正直者の扉である」'][i]:'AB'[i])
+ }}
+ if(n===9){
+ ['この部屋では全員嘘をついている','この部屋で本当のことを言っているのは1人','この部屋で本当のことを言っているのは2人','この部屋で本当のことを言っているのは3人','この部屋では全員本当のことを言っている'].forEach((line,i)=>{
+ const row=add(box,'div',null,'clown');
+ row.innerHTML='<svg viewBox="0 0 48 48" stroke="#201d33" stroke-width="2" aria-hidden="true"><g fill="'+['#fc857f','#fbc84e','#7edfc9','#b49afe','#7abaff'][i]+'"><circle cx="10" cy="24" r="9"/><circle cx="38" cy="24" r="9"/><circle cx="24" cy="19" r="16"/></g><ellipse cx="24" cy="27" rx="16" ry="17" fill="white"/><path d="M18 20v5m12-5v5m-13 8q7 8 14 0" fill="none"/><circle cx="24" cy="28" r="4" fill="#ff5a61"/></svg>';
+ add(row,'span','ABCDE'[i]+'「'+line+'」')
+ })
+ }
+}
+function review(i){
+ const q=questions[i],a=state.answers[i],d=add($('review'),'article');
+ add(d,'h2','第'+(i+1)+'問　'+(a.timeout?'時間切れ':a.ok?'正解！':'不正解')+'　｜　解説');
+ if(a.door){
+  add(d,'h3','正解　扉を直接開けた！');
+  add(d,'p','確かに、45分後に扉を開けてくださいと言いました。');
+  add(d,'p','線香が燃え尽きたのは41分15秒。そこから3分45秒、あなたは本当に待って扉を開けました。誤差を補填してもらう必要すらありませんでしたね。');
+  add(d,'b','＋16点　認知IQに虚数単位 i がつきました。');
+ }else{
+ add(d,'h3','正解　'+q.solution);
+ if(i===1&&!a.timeout)add(d,'p','あなたの回答　'+a.value[0]+'分'+a.value[1]+'秒');
+ if(i!==1)add(d,'p','あなたの回答　'+(i===2?[...a.value].map((v,k)=>v==='1'?'①②③④⑤⑥'[k]:'').join(''):q.options[a.value]??a.value));
+ prose(d,q.explanation);
+ }
+ if(i===2)add(d,'small','ここでの反転は、この問題独自の解釈です。');
+ if(i===6)add(d,'small','悪魔が解を知り、クリアを保証しているという架空の設定です。現実の毒物を混ぜたり飲んだりしないでください。');
+ if(i===8)add(d,'b','真　Cとあなた　／　偽　A・B・D・E');
+ const next=add(d,'button','次へ進む','primary');
+ next.onclick=()=>{
+  if(!state.reviewing||state.answers.length!==i+1)return;
+  state.reviewing=false;save();markStep();render();
+ };
+}
+function finish(n,timeout=false,door=false){
+ if(state.answers.length!==n-1)return;
+ if(!timeout&&!door&&($('submit').disabled||composing))return;
+ if(!timeout&&[6,10].includes(n)&&!answerAllowed(value))return;
+ if(n===2){
+  if(state.start==null)return;
+  const now=Date.now();
+  timeout=expired(state.start,now);
+  if(timeout)door=false;
+  else if(doorOpen(state.start,now)){if(!door)return}
+  else if(door||!validPair(value))return;
+ }
+ clearInterval(interval);
+ if(n===10)state.seconds=elapsedSeconds(state.id,Date.now());
+ state.answers.push(door?{value:'扉',ok:true,door:true}:{value:timeout?'':value,ok:!timeout&&correct(n,value),timeout});
+ state.draft=null;state.start=null;state.reviewing=n<10;save();
+ markStep();
+ if(n===10)recordScore();
+ if(timeout&&$('notes').open)$('notes').close();
+ render();
+}
+function update(v){
+ value=v;state.draft=v;save();
+ $('submit').disabled=composing||v==null||String(v).trim()==='';
+}
+function entry(n){
+ const input=add($('options'),n===10?'textarea':'input');input.id='entry';
+ if(n!==10)input.type='text';else input.rows=6;
+ input.placeholder=({6:'答えの数を入力してください。',10:'あなたの質問'})[n];
+ input.setAttribute('aria-label',input.placeholder);input.autocomplete='off';
+ if(n===6)input.inputMode='numeric';
+ const counter=add($('options'),'small',null,'counter');
+ counter.id='entryCount';input.setAttribute('aria-describedby',counter.id);
+ function sync(){
+  if(state.answers.length!==n-1)return;
+  const v=input.value,used=answerUnits(v),over=used>answerLimit;
+  counter.textContent='全角2・半角1　'+used+' / '+answerLimit+(over?'（'+(used-answerLimit)+'超過）':'');
+  counter.classList.toggle('over',over);
+  input.setAttribute('aria-invalid',String(over));
+  if(!composing)update(v);
+  $('submit').disabled=composing||!answerAllowed(v);
+ }
+ input.value=state.draft??'';sync();
+ input.oncompositionstart=()=>{composing=true;$('submit').disabled=true};
+ input.oncompositionend=()=>{composing=false;sync()};
+ input.oninput=sync;
+ return input;
+}
+function incense(q){
+ const box=$('options');
+ box.style.display='block';
+ if(state.start==null){
+  $('submit').hidden=true;
+  const next=add(box,'button','次へ','primary');
+  next.onclick=()=>{
+   if(state.start!=null)return;
+   state.start=Date.now();markStep();save();render();
+  };
+  return;
+ }
+ $('memo').hidden=true;
+ $('story').replaceChildren();
+ prose($('story'),q.twist);
+ const stage=add(box,'button',null,'stage');
+ stage.type='button';
+ stage.onclick=()=>finish(2,false,true);
+ add(stage,'span','扉のロスタイムタイマー');
+ const clock=add(stage,'span');clock.id='clock';
+ add(box,'h3','ずれた時間');
+ const fields=add(box,'div',null,'durationFields');
+ const inputs=['分','秒'].map((unit,i)=>{
+  const el=add(fields,'input');el.type='text';el.inputMode='numeric';el.autocomplete='off';
+  el.setAttribute('aria-label','ずれた時間（'+unit+'）');el.value=state.draft?.[i]??'';
+  add(fields,'b',unit);return el
+ });
+ const hint=add(box,'small','');hint.setAttribute('role','status');
+ function sync(){
+  if(state.answers.length!==1||composing)return;
+  const pair=inputs.map(el=>el.value);
+  update(pair);
+  $('submit').disabled=!validPair(pair)||doorOpen(state.start,Date.now());
+  hint.textContent=pair.every(s=>s.trim())&&!validPair(pair)?'分と秒は数字で入力してください。秒は0〜59です。':'';
+ }
+ for(const input of inputs){
+  input.oninput=sync;
+  input.oncompositionstart=()=>{composing=true;$('submit').disabled=true};
+  input.oncompositionend=()=>{composing=false;sync()};
+ }
+ sync();
+ function tick(){
+  const now=Date.now();
+  if(expired(state.start,now)){finish(2,true);return}
+  if(doorOpen(state.start,now))$('submit').disabled=true;
+  const sec=elapsedSeconds(state.start,now);
+  clock.textContent=Math.floor(sec/60)+'分'+String(sec%60).padStart(2,'0')+'秒';
+ }
+ interval=setInterval(tick,25);tick();
+}
+function choices(n,q){
+ const box=$('options');
+ if(n===3){
+ box.className='checks';
+ const bits=[...(state.draft??'001000')];
+ q.options.forEach((o,i)=>{
+ const l=add(box,'label'),c=add(l,'input');c.type='checkbox';c.checked=bits[i]==='1';c.disabled=i===2;
+ l.append(o);c.onchange=()=>{bits[i]=c.checked?'1':'0';update(bits.join(''))}
+ });if(state.draft!==null)update(state.draft);
+ }else{
+ box.className=[4,7,9].includes(n)?'stack':n===8?'runes':'';
+ q.options.forEach((o,i)=>{
+ const b=add(box,'button',null,'choice');add(b,'span','ABCDE'[i]);b.append(o);
+ b.setAttribute('aria-pressed',i===state.draft);
+ b.onclick=()=>{update(i);for(const other of box.children)other.setAttribute('aria-pressed',other===b)};
+ });update(state.draft)
+ }
+}
+function render(){
+ clearInterval(interval);composing=false;value=null;
+ const i=state?.answers.length??0,n=i+1,q=questions[i];
+ window.scrollTo(0,0);
+ if(state)$('historyBar').append($('prefs'));
+ $('historyBar').hidden=false;
+ $('intro').hidden=!!state;$('quiz').hidden=!state||!q;$('end').hidden=i!==10;
+ for(const id of ['track','review','story','visual','options'])$(id).replaceChildren();
+ if(!state)return;
+ if(!q){result();return}
+ if(i&&state.reviewing){
+  $('quiz').hidden=true;
+  review(i-1);
+  return;
+ }
+ $('number').textContent=n===10?'FINAL':'第'+n+'問／10';$('title').textContent=q.title;
+ for(let k=0;k<10;k++)add($('track'),'i',null,k<i?'past':k===i?'here':'');
+ prose($('story'),q.story);draw(n);
+ $('prompt').hidden=!q.prompt;$('prompt').textContent=q.prompt;
+ $('memo').hidden=false;$('submit').hidden=false;$('submit').disabled=true;
+ $('submit').onclick=()=>finish(n);
+ $('options').className='';$('options').style.display='';
+ if(n===2)incense(q);else if(n===6||n===10){$('options').style.display='block';entry(n)}else choices(n,q);
+}
+function result(){
+ $('output').hidden=true;
+ $('yes').setAttribute('aria-pressed','false');
+ $('no').setAttribute('aria-pressed','false');
+ $('share').value='';$('mine').textContent='';
+}
+function choose(include){
+ const count=tally(state),answer=include?state.answers[9].value:null;
+ $('yes').setAttribute('aria-pressed',include);
+ $('no').setAttribute('aria-pressed',!include);
+ $('output').hidden=false;
+ $('score').textContent=scoreLabel(count,state.answers[1].door);
+ $('total').textContent='第1〜9問　'+count+'問正解　戻った回数 '+(state.backs??0)+'回';
+ $('duration').textContent=state.seconds==null?'':durationLabel(state.seconds);
+ $('modeLabel').textContent=finalLabels(answer,state.prior).join('\n');
+ $('report').replaceChildren();
+ state.answers.slice(0,9).forEach((a,i)=>add($('report'),'b',(i+1)+(a.ok?' ○':' ×'),a.ok?'yes':'no'));
+ $('withAnswer').hidden=!include;$('withoutAnswer').hidden=include;
+ $('mine').textContent=answer??'';
+ const base=location.protocol==='file:'?'https://allelseuraofs.github.io/ninchi-break/':location.origin+location.pathname;
+ $('share').value=template(base,count,answer,state.backs,state.seconds,state.prior,state.answers[1].door);
+ $('preview').href=resultLink('',count,answer,state.backs,state.seconds,state.prior,state.answers[1].door);
+ $('notice').textContent='';
+}
+$('yes').onclick=()=>choose(true);
+$('no').onclick=()=>choose(false);
+function route(){
+ const data=parseResult(location.hash);
+ $('linked').hidden=!data;
+ $('historyBar').hidden=!!data;
+ if(!data){render();return}
+ clearInterval(interval);
+ for(const id of ['intro','quiz','end'])$(id).hidden=true;
+ $('review').replaceChildren();
+ $('sharedScore').textContent=data.error?'無効な結果リンクです':scoreLabel(data.count,data.door);
+ $('sharedBacks').textContent=data.backs==null?'':'戻った回数 '+data.backs+'回';
+ $('sharedDuration').textContent=data.seconds==null?'':durationLabel(data.seconds);
+ $('linkedLabel').textContent=data.error?'':finalLabels(data.answer,data.prior).join('\n');
+ $('judge').hidden=!data.answer;
+ $('scenario').textContent=data.answer?questions[9].story.split('回答欄')[0].trim():'';
+ $('response').textContent=data.answer??'';
+ $('guide').replaceChildren();
+ if(data.answer){
+  const guide=add($('guide'),'details');
+  guide.ontoggle=()=>{
+   if(guide.open)history.replaceState({...history.state,guideSeen:true},'');
+  };
+  add(guide,'summary','解説と回答例を見る');
+  prose(guide,questions[9].explanation);
+  add(guide,'p','天使は正しい道を知っていて、時間や音程の違いを伝えられるものとします。すべての制約を守り、1回の質問と1回の「はい」で3本の道を区別できたら正解。配点は16点です。');
+ }
+ window.scrollTo(0,0);
+}
+$('play').onclick=()=>{
+ if(state&&state.answers.length<10&&!confirm('このタブで進行中の挑戦を終了して、第1問から始めますか？'))return;
+ const prior=parseResult(location.hash)?.error?undefined:Boolean(history.state?.guideSeen||$('guide').querySelector('details')?.open);
+ history.replaceState(null,'',location.href.split('#')[0]);
+ $('linked').hidden=true;
+ startChallenge(prior);
+};
+window.addEventListener('hashchange',route);
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('share').value);$('notice').textContent='コピーしました。'}catch{$('share').select();$('notice').textContent='選択した共有文をコピーしてください。'}};
+$('memo').onclick=()=>$('notes').showModal();$('closeNotes').onclick=()=>$('notes').close();
+$('begin').onclick=$('retry').onclick=()=>startChallenge();
+function startChallenge(prior){state={prior,id:Date.now(),backs:0,answers:[],start:null,draft:null};markStep(true);$('pastScores').open=false;$('scratch').value='';save();render()};
+if(state&&!state.id&&state.answers.length<10&&!location.hash){
+ state.id=Date.now();state.backs=0;save();markStep(true);
+}
+window.addEventListener('pageshow',e=>{if(e.persisted){try{state=JSON.parse(sessionStorage.getItem(key))||state}catch{}visitStep(history.state);route()}});
+visitStep(history.state);
+paintScores();
+route();
+
+</script><!--
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Noto
+Upstream-Contact: https://github.com/googlei18n/noto-fonts/issues
+ http://groups.google.com/group/noto-font
+Source: https://github.com/googlei18n/noto-fonts
+
+Files: *
+Copyright:
+  2010,2012-2020, Google Inc.
+  2015-2020, Google LLC.
+License-Grant:
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+License: OFL-1.1
+
+Files:
+ debian/*
+Copyright:
+  2013-2020, Jonas Smedegaard <dr@jones.dk>
+  2020, Purism, SPC
+  2013, Vasudev Kamath <kamathvasudev@gmail.com>
+License-Grant:
+ This program is free software;
+ you can redistribute it and/or modify it
+ under the terms of the GNU General Public License
+ as published by the Free Software Foundation;
+ either version 3, or (at your option) any later version.
+License: GPL-3+
+
+Files:
+ debian/NotoMono/NotoMono-Regular.ttf
+Copyright:
+  2007, Google Inc.
+License-Grant:
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+License: OFL-1.1
+
+License: OFL-1.1
+ PREAMBLE
+ .
+ The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects,
+ to support the font creation efforts
+ of academic and linguistic communities,
+ and to provide a free and open framework
+ in which fonts may be shared and improved
+ in partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied,
+ modified and redistributed freely
+ as long as they are not sold by themselves.
+ The fonts, including any derivative works,
+ can be bundled, embedded,
+ redistributed and/or sold with any software
+ provided that any reserved names are not used
+ by derivative works.
+ The fonts and derivatives, however,
+ cannot be released under any other type of license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ "Font Software" refers to the set of files
+ released by the Copyright Holder(s) under this license
+ and clearly marked as such.
+ This may include source files, build scripts and documentation.
+ .
+ "Reserved Font Name" refers to any names specified as such
+ after the copyright statement(s).
+ .
+ "Original Version" refers to the collection
+ of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ "Modified Version" refers to any derivative
+ made by adding to, deleting, or substituting --
+ in part or in whole --
+ any of the components of the Original Version,
+ by changing formats
+ or by porting the Font Software to a new environment.
+ .
+ "Author" refers to any designer, engineer, programmer,
+ technical writer or other person
+ who contributed to the Font Software.
+ .
+ PERMISSION & CONDITIONS
+ .
+ Permission is hereby granted, free of charge,
+ to any person obtaining a copy of the Font Software,
+ to use, study, copy, merge, embed, modify, redistribute,
+ and sell modified and unmodified copies of the Font Software,
+ subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components,
+ in Original or Modified Versions,
+ may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software
+ may be bundled, redistributed and/or sold with any software,
+ provided that each copy contains the above copyright notice
+ and this license.
+ These can be included either as stand-alone text files,
+ human-readable headers or in the appropriate
+ machine-readable metadata fields within text or binary files
+ as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use
+ the Reserved Font Name(s)
+ unless explicit written permission is granted
+ by the corresponding Copyright Holder.
+ This restriction only applies to the primary font name
+ as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s)
+ or the Author(s) of the Font Software
+ shall not be used to promote,
+ endorse or advertise any Modified Version,
+ except to acknowledge the contribution(s)
+ of the Copyright Holder(s) and the Author(s)
+ or with their explicit written permission.
+ .
+ 5) The Font Software,
+ modified or unmodified, in part or in whole,
+ must be distributed entirely under this license,
+ and must not be distributed under any other license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void
+ if any of the above conditions are not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED "AS IS",
+ WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+ INCLUDING BUT NOT LIMITED TO
+ ANY WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT,
+ INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+ THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+License: GPL-3+
+License-Reference: /usr/share/common-licenses/GPL-3
+
+--></html>
